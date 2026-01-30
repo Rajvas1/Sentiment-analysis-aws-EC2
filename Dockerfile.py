@@ -12,6 +12,7 @@ EXPOSE 8080
 
 ENV PORT=8080
 
+# Fixed: Multiline command format
 CMD streamlit run app.py \
     --server.port=8080 \
     --server.address=0.0.0.0 \

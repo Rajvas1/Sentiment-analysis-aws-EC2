@@ -1,0 +1,100 @@
+2026-01-30 11:56:19,768 - INFO - Prepairing to download Nltk essentials
+2026-01-30 11:56:19,987 - INFO - Downloaded nltk essentials sucessfully.
+2026-01-30 11:57:24,042 - INFO - Loading the required dataset..
+2026-01-30 11:57:24,926 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 11:57:25,148 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 11:57:25,174 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/stanfordnlp/imdb/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/README.md "HTTP/1.1 200 OK"
+2026-01-30 11:57:25,409 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/imdb.py "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 11:57:25,635 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/imdb.py "HTTP/1.1 404 Not Found"
+2026-01-30 11:57:26,344 - INFO - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/imdb/imdb.py "HTTP/1.1 200 OK"
+2026-01-30 11:57:26,623 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/imdb/revision/e6281661ce1c48d982bc483cf8a173c1bbeb5d31 "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 11:57:26,839 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/stanfordnlp/imdb/revision/e6281661ce1c48d982bc483cf8a173c1bbeb5d31 "HTTP/1.1 200 OK"
+2026-01-30 11:57:27,063 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/.huggingface.yaml "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 11:57:27,282 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-30 11:57:27,591 - INFO - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=imdb "HTTP/1.1 404 Not Found"
+2026-01-30 11:57:27,832 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/plain_text?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 11:57:28,059 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/stanfordnlp/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/plain_text?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-01-30 11:57:28,277 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 11:57:28,498 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/stanfordnlp/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-30 11:57:28,769 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/dataset_infos.json "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 11:57:29,038 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-30 11:57:29,298 - INFO - Dataset loaded successfully.
+2026-01-30 11:57:29,298 - INFO - Converting into dataframes
+2026-01-30 11:57:31,082 - INFO - Creating a new coloumn named sentiment
+2026-01-30 11:57:31,097 - INFO - Renaming the columns
+2026-01-30 11:57:31,104 - INFO - Fetching the sample database which is required by the user
+2026-01-30 12:00:34,847 - INFO - Executing the main code..
+2026-01-30 12:00:34,849 - INFO - Prepairing to download Nltk essentials
+2026-01-30 12:00:34,850 - INFO - Downloaded nltk essentials sucessfully.
+2026-01-30 12:00:48,361 - INFO - Loading the required dataset..
+2026-01-30 12:00:48,611 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:00:48,829 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:00:48,842 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/stanfordnlp/imdb/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/README.md "HTTP/1.1 200 OK"
+2026-01-30 12:00:49,080 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/imdb.py "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:00:49,298 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/imdb.py "HTTP/1.1 404 Not Found"
+2026-01-30 12:00:49,990 - INFO - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/imdb/imdb.py "HTTP/1.1 200 OK"
+2026-01-30 12:00:50,245 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/imdb/revision/e6281661ce1c48d982bc483cf8a173c1bbeb5d31 "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:00:50,490 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/stanfordnlp/imdb/revision/e6281661ce1c48d982bc483cf8a173c1bbeb5d31 "HTTP/1.1 200 OK"
+2026-01-30 12:00:50,721 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/.huggingface.yaml "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:00:50,941 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-30 12:00:53,120 - INFO - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=imdb "HTTP/1.1 404 Not Found"
+2026-01-30 12:00:53,339 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/plain_text?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:00:53,561 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/stanfordnlp/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/plain_text?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-01-30 12:00:53,792 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:00:54,014 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/stanfordnlp/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-30 12:00:54,268 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/dataset_infos.json "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:00:54,502 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-30 12:00:54,660 - INFO - Dataset loaded successfully.
+2026-01-30 12:00:54,660 - INFO - Converting into dataframes
+2026-01-30 12:00:56,286 - INFO - Creating a new coloumn named sentiment
+2026-01-30 12:00:56,288 - INFO - Renaming the columns
+2026-01-30 12:00:56,293 - INFO - Fetching the sample database which is required by the user
+2026-01-30 12:08:04,463 - INFO - Prepairing to download Nltk essentials
+2026-01-30 12:08:04,838 - INFO - Downloaded nltk essentials sucessfully.
+2026-01-30 12:08:22,508 - INFO - Loading the required dataset..
+2026-01-30 12:08:23,316 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:23,546 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:23,564 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/stanfordnlp/imdb/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/README.md "HTTP/1.1 200 OK"
+2026-01-30 12:08:23,885 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/imdb.py "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:24,120 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/imdb.py "HTTP/1.1 404 Not Found"
+2026-01-30 12:08:24,120 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-01-30 12:08:24,827 - INFO - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/imdb/imdb.py "HTTP/1.1 200 OK"
+2026-01-30 12:08:25,070 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/imdb/revision/e6281661ce1c48d982bc483cf8a173c1bbeb5d31 "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:25,325 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/stanfordnlp/imdb/revision/e6281661ce1c48d982bc483cf8a173c1bbeb5d31 "HTTP/1.1 200 OK"
+2026-01-30 12:08:25,544 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/.huggingface.yaml "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:25,761 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-30 12:08:26,034 - INFO - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=imdb "HTTP/1.1 404 Not Found"
+2026-01-30 12:08:26,269 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/plain_text?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:26,492 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/stanfordnlp/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/plain_text?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-01-30 12:08:26,711 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:26,931 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/stanfordnlp/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-30 12:08:27,190 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/dataset_infos.json "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:27,410 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-30 12:08:27,478 - INFO - Dataset loaded successfully.
+2026-01-30 12:08:27,478 - INFO - Converting into dataframes
+2026-01-30 12:08:28,926 - INFO - Creating a new coloumn named sentiment
+2026-01-30 12:08:28,931 - INFO - Renaming the columns
+2026-01-30 12:08:28,938 - INFO - Fetching the sample database which is required by the user
+2026-01-30 12:08:42,245 - INFO - Loading the required dataset..
+2026-01-30 12:08:42,491 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:42,709 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:42,717 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/stanfordnlp/imdb/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/README.md "HTTP/1.1 200 OK"
+2026-01-30 12:08:42,940 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/imdb.py "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:43,158 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/imdb.py "HTTP/1.1 404 Not Found"
+2026-01-30 12:08:43,849 - INFO - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/imdb/imdb.py "HTTP/1.1 200 OK"
+2026-01-30 12:08:44,086 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/imdb/revision/e6281661ce1c48d982bc483cf8a173c1bbeb5d31 "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:44,304 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/stanfordnlp/imdb/revision/e6281661ce1c48d982bc483cf8a173c1bbeb5d31 "HTTP/1.1 200 OK"
+2026-01-30 12:08:44,532 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/.huggingface.yaml "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:44,748 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-30 12:08:44,985 - INFO - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=imdb "HTTP/1.1 404 Not Found"
+2026-01-30 12:08:45,214 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/plain_text?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:45,452 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/stanfordnlp/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/plain_text?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-01-30 12:08:45,673 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:45,911 - INFO - HTTP Request: GET https://huggingface.co/api/datasets/stanfordnlp/imdb/tree/e6281661ce1c48d982bc483cf8a173c1bbeb5d31?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-30 12:08:46,218 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/dataset_infos.json "HTTP/1.1 307 Temporary Redirect"
+2026-01-30 12:08:46,441 - INFO - HTTP Request: HEAD https://huggingface.co/datasets/stanfordnlp/imdb/resolve/e6281661ce1c48d982bc483cf8a173c1bbeb5d31/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-30 12:08:46,504 - INFO - Dataset loaded successfully.
+2026-01-30 12:08:46,504 - INFO - Converting into dataframes
+2026-01-30 12:08:47,929 - INFO - Creating a new coloumn named sentiment
+2026-01-30 12:08:47,933 - INFO - Renaming the columns
+2026-01-30 12:08:47,937 - INFO - Fetching the sample database which is required by the user
